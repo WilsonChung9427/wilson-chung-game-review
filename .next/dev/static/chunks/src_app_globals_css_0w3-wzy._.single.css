@@ -1,0 +1,80 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+body {
+  color: #fff;
+  background-color: #0f172a;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #38bdf8;
+}
+
+form {
+  background: #1e293b;
+  border-radius: 10px;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  display: flex;
+}
+
+input, textarea {
+  border: none;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+button {
+  color: #000;
+  cursor: pointer;
+  background-color: #38bdf8;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0ea5e9;
+}
+
+.game-card {
+  background: #1e293b;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 15px;
+}
+
+.reviews-section {
+  background: #1e293b;
+  border-radius: 14px;
+  margin-top: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px #0006;
+}
+
+.search-input {
+  color: #fff;
+  box-sizing: border-box;
+  background: #0f172a;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.search-input:focus {
+  outline: 2px solid #38bdf8;
+}
+
+/*# sourceMappingURL=src_app_globals_css_0w3-wzy._.single.css.map*/
