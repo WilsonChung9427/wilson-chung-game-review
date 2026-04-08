@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Game Review Tracker
 
-## Getting Started
+## 📌 Overview
 
-First, run the development server:
+The **Game Review Tracker** is a web application that allows users to add, view, and manage video game reviews in a clean and interactive interface.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+This project was built as part of a web development assignment to demonstrate front-end design, state management, and user interaction using modern JavaScript.
+
+---
+
+## 🚀 Features
+
+* 🔍 Search functionality to quickly find games
+* ➕ Add new game reviews with:
+
+  * Game title
+  * Description
+  * Rating
+  * Image upload
+* 🗂️ Display a list of submitted games
+* ⭐ Organized and styled review cards
+* ❌ “No results found” feedback when searching
+* 🎨 Responsive and modern UI design
+
+---
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+* Node.js *(if applicable)*
+* Express *(if applicable)*
+
+---
+
+## 📂 Project Structure
+
+```
+/project-root
+│── src/
+│   ├── components/
+│   ├── apps/
+│── public/
+│── package.json
+│── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚙️ Installation & Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. Clone the repository
 
-## Learn More
+```
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Navigate into the project folder
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+cd game-review-tracker
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 3. Install dependencies
 
-## Deploy on Vercel
+```
+npm install
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 4. Run the project
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+npm run dev
+```
+
+### 5. Open in browser
+
+```
+http://localhost:3000
+```
+
+---
+
+## 💡 Learning Outcomes
+
+Through this project, I gained experience in:
+
+* Building dynamic user interfaces
+* Managing user input and state
+* Structuring a scalable front-end project
+* Using Git and GitHub for version control
+* Debugging and optimizing UI components
+
+---
+
+## 🔮 Future Improvements
+
+* Edit and delete reviews
+* User authentication system
+* Backend database integration
+* Sorting and filtering options
+* Deploying the application online
+
+---
+
+## 👨‍💻 Author
+
+**Wilson Chung**
+
+---
+
+## 📄 License
+
+This project is for educational purposes only.
